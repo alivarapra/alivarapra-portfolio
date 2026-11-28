@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /portfolio-details.html
+
+Sitemap: https://alimk.netlify.app/sitemap.xml
