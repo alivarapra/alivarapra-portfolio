@@ -1273,3 +1273,155 @@ section,
 .starter-section {
   /* Add your styles here */
 }
+/*--------------------------------------------------------------
+# AI Tools I Use
+--------------------------------------------------------------*/
+.skills .ai-tools {
+  margin-top: 40px;
+}
+
+.skills .ai-tools h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--heading-color);
+}
+
+.skills .ai-tools-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.skills .ai-tool {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: 50px;
+  background: var(--surface-color);
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 70%);
+  color: var(--default-color);
+  font-weight: 500;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.skills .ai-tool i {
+  color: var(--accent-color);
+  font-size: 18px;
+}
+
+.skills .ai-tool:hover {
+  background: var(--accent-color);
+  color: var(--contrast-color);
+}
+
+.skills .ai-tool:hover i {
+  color: var(--contrast-color);
+}
+
+/*==============================================================
+# THEME: "Slate & Teal" — professional but relaxed
+# All theme overrides live here; delete this block to revert.
+==============================================================*/
+:root {
+  --default-font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --heading-font: "Plus Jakarta Sans", "Inter", sans-serif;
+  --nav-font: "Inter", sans-serif;
+
+  --background-color: #fbfaf7;   /* warm paper white */
+  --default-color: #3a4148;      /* soft charcoal text */
+  --heading-color: #17252f;      /* deep slate */
+  --accent-color: #0b7a70;       /* calm teal */
+  --highlight-color: #f2a541;    /* warm amber, used sparingly */
+  --surface-color: #ffffff;
+  --contrast-color: #ffffff;
+
+  --nav-color: #b4c2cb;
+  --nav-hover-color: #ffffff;
+  --nav-mobile-background-color: #13212b;
+  --nav-dropdown-background-color: #13212b;
+  --nav-dropdown-color: #b4c2cb;
+  --nav-dropdown-hover-color: #ffffff;
+
+  --radius: 14px;
+  --shadow: 0 6px 24px rgba(23, 37, 47, 0.08);
+}
+
+.light-background {
+  --background-color: #f2f0eb;   /* warm sand */
+  --surface-color: #ffffff;
+}
+
+.dark-background {
+  --background-color: #13212b;   /* slate sidebar */
+  --default-color: #ffffff;
+  --heading-color: #ffffff;
+  --surface-color: #1d2f3b;
+  --contrast-color: #ffffff;
+}
+
+body { line-height: 1.7; }
+h1, h2, h3, h4, h5, h6 { letter-spacing: -0.01em; }
+
+/* Sidebar */
+.header { background: linear-gradient(180deg, #13212b 0%, #182c38 100%); }
+.header .profile-img img { border: 4px solid rgba(255,255,255,0.12); box-shadow: 0 0 0 4px var(--accent-color); }
+.header .sitename { font-family: var(--heading-font); font-weight: 800; }
+.navmenu a, .navmenu a:focus { border-radius: 10px; }
+.navmenu a:hover .navicon, .navmenu .active .navicon { color: var(--highlight-color); }
+
+/* Hero: slate tint over photo, friendlier type */
+.hero:before { background: linear-gradient(120deg, rgba(19,33,43,0.88) 0%, rgba(11,122,112,0.55) 100%); }
+.hero h2 { font-family: var(--heading-font); font-weight: 800; letter-spacing: -0.02em; }
+.hero p { font-weight: 300; }
+.hero p span { border-bottom-color: var(--highlight-color); font-weight: 500; }
+
+/* Section titles: short amber + teal underline */
+.section-title h2 { font-weight: 800; }
+.section-title h2:after { width: 56px; height: 4px; border-radius: 4px;
+  background: linear-gradient(90deg, var(--accent-color) 0 60%, var(--highlight-color) 60% 100%); }
+
+/* About */
+.about img.img-fluid { border-radius: var(--radius); box-shadow: var(--shadow); }
+.about .content ul i { color: var(--highlight-color); }
+
+/* Stats */
+.stats .stats-item { background: var(--surface-color); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); }
+
+/* Skills */
+.skills .progress-bar-wrap { border-radius: 20px; height: 8px; background: #e4e1da; }
+.skills .progress-bar { border-radius: 20px; height: 8px;
+  background: linear-gradient(90deg, var(--accent-color), #18a394); }
+.skills .progress .skill { font-family: var(--heading-font); text-transform: none; font-size: 15px; font-weight: 600; }
+.skills .ai-tool { box-shadow: var(--shadow); border-color: transparent; }
+
+/* Resume */
+.resume .resume-item h4 { font-family: var(--heading-font); text-transform: none; color: var(--heading-color); font-weight: 700; }
+.resume .resume-item h5 { background: color-mix(in srgb, var(--accent-color), transparent 88%); color: var(--accent-color); border-radius: 50px; display: inline-block; padding: 4px 14px; }
+.resume .resume-item::before { border-color: var(--accent-color); background: var(--background-color); }
+
+/* Works */
+.portfolio .portfolio-filters li { border-radius: 50px; padding: 6px 16px; font-weight: 500; }
+.portfolio .portfolio-filters li:hover,
+.portfolio .portfolio-filters li.filter-active { background: var(--accent-color); color: var(--contrast-color); }
+.portfolio .portfolio-content { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+
+/* Services */
+.services .service-item { position: relative; isolation: isolate; padding: 26px 32px; transition: transform .3s; }
+.services .service-item::before { content: ""; position: absolute; inset: 0 12px; z-index: -1; background: var(--surface-color); border-radius: var(--radius); box-shadow: var(--shadow); }
+.services .service-item:hover { transform: translateY(-4px); }
+.services .service-item .icon { border-radius: 14px; background: color-mix(in srgb, var(--accent-color), transparent 88%); border: none; }
+.services .service-item .icon i { color: var(--accent-color); }
+.services .service-item:hover .icon { background: var(--accent-color); }
+.services .service-item:hover .icon i { color: #fff; }
+
+/* Contact */
+.contact .info-wrap, .contact .php-email-form { border-radius: var(--radius); box-shadow: var(--shadow); border-top: 4px solid var(--accent-color); }
+.contact .php-email-form button[type=submit] { border-radius: 50px; padding: 12px 32px; font-weight: 600; }
+.contact .info-item i { border-radius: 12px; }
+.form-control { border-radius: 10px !important; }
+
+.scroll-top { border-radius: 50%; }
